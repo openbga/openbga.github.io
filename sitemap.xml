@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://openbga.github.io/</loc></url>
+  <url><loc>https://openbga.github.io/environmental-lims/</loc></url>
+  <url><loc>https://openbga.github.io/environmental-lims/roadmap/</loc></url>
+  <url><loc>https://openbga.github.io/qm-lims/</loc></url>
+  <url><loc>https://openbga.github.io/qm-lims/roadmap.html</loc></url>
+  <url><loc>https://openbga.github.io/toxicology-lims/</loc></url>
+  <url><loc>https://openbga.github.io/biorepository/</loc></url>
+  <url><loc>https://openbga.github.io/biorepository/roadmap/</loc></url>
+  <url><loc>https://openbga.github.io/interface-engine/</loc></url>
+  <url><loc>https://openbga.github.io/lab-ops/</loc></url>
+  <url><loc>https://openbga.github.io/lab-ops/roadmap/</loc></url>
+</urlset>
