@@ -27,6 +27,7 @@ PROJECTS = [
     "interface-engine",
     "lab-ops",
     "veterinary-lims",
+    "pathology-lims",
 ]
 USER_AGENT = "openbga-sitemap-generator/1.0 (+https://github.com/openbga/openbga.github.io)"
 MAX_PAGES_PER_PROJECT = 500
