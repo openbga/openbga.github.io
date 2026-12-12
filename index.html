@@ -4,13 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="google-site-verification" content="kjJpjp9HcT0XCippp9WHo10wKHWqaFmvI5slo4zgyKI">
-    <title>OpenBGA: free, open-source laboratory software from BGASoft</title>
-    <meta name="description" content="Explore free, open-source LIMS for water testing, manufacturing QC and diagnostic labs. Compare workflows, try hosted demos and find source code.">
+    <title>Free, open-source LIMS and laboratory software | OpenBGA</title>
+    <meta name="description" content="Compare free, open-source LIMS and lab software by workflow. See which features are available, explore the roadmaps and try six demos with sample data.">
     <meta name="theme-color" content="#0a6f7a">
     <link rel="canonical" href="https://openbga.github.io/">
     <meta property="og:site_name" content="OpenBGA">
-    <meta property="og:title" content="OpenBGA: open-source laboratory software">
-    <meta property="og:description" content="Eight open-source projects from BGASoft for laboratories, released under AGPL-3.0-only with no licence fee.">
+    <meta property="og:title" content="Free, open-source LIMS and laboratory software | OpenBGA">
+    <meta property="og:description" content="Compare free, open-source LIMS and lab software by workflow. See which features are available, explore the roadmaps and try six demos with sample data.">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://openbga.github.io/">
@@ -55,7 +55,7 @@
               "item": {
                 "@type": "SoftwareApplication",
                 "name": "OpenBGA Environmental LIMS",
-                "description": "A free environmental LIMS for US water, wastewater and soil testing laboratories. Follow a sample from chain of custody and receipt through batch QC and holding-time checks to an independently reviewed result and a versioned client report.",
+                "description": "A LIMS for US labs testing water, wastewater and soil. Record chain of custody at receipt and check holding times. An independent reviewer checks results before authorized staff issue a client report.",
                 "url": "https://openbga.github.io/environmental-lims/",
                 "license": "https://spdx.org/licenses/AGPL-3.0-only.html",
                 "sameAs": "https://github.com/openbga/environmental-lims",
@@ -68,7 +68,7 @@
               "item": {
                 "@type": "SoftwareApplication",
                 "name": "OpenBGA QM LIMS",
-                "description": "A quality management (QM) LIMS for manufacturing quality control laboratories. Trace each material lot from sampling and testing through independent review to the QC decision and a versioned certificate of analysis (CoA).",
+                "description": "A quality management (QM) LIMS for manufacturing labs. Check results against the specifications for a material lot. After independent review, record the quality control decision and issue a versioned certificate of analysis (CoA).",
                 "url": "https://openbga.github.io/qm-lims/",
                 "license": "https://spdx.org/licenses/AGPL-3.0-only.html",
                 "sameAs": "https://github.com/openbga/qm-lims",
@@ -81,7 +81,7 @@
               "item": {
                 "@type": "SoftwareApplication",
                 "name": "OpenBGA Toxicology LIMS",
-                "description": "An offline toxicology LIS for small US clinical laboratories. Record orders, check analyzer results and quality controls, and issue a versioned PDF after technical review. It runs on one laboratory computer without a server or internet connection.",
+                "description": "An offline laboratory information system (LIS) for small US toxicology labs. Check analyzer results and quality controls before technical review. Each report version has its own PDF. The software runs on one computer without a server.",
                 "url": "https://openbga.github.io/toxicology-lims/",
                 "license": "https://spdx.org/licenses/AGPL-3.0-only.html",
                 "sameAs": "https://github.com/openbga/toxicology-lims",
@@ -107,7 +107,7 @@
               "item": {
                 "@type": "SoftwareApplication",
                 "name": "OpenBGA Interface Engine",
-                "description": "An interface engine for clinical laboratories. Connect ASTM analyzers to laboratory systems, exchange HL7 v2 messages over MLLP and track delimited files. Each message is recorded on a computer the laboratory owns.",
+                "description": "Connect ASTM analyzers to a laboratory information system (LIS). Follow a message to each destination and check the HL7 reply. A serial bridge can pass data through without recording it.",
                 "url": "https://openbga.github.io/interface-engine/",
                 "license": "https://spdx.org/licenses/AGPL-3.0-only.html",
                 "sameAs": "https://github.com/openbga/interface-engine",
@@ -120,7 +120,7 @@
               "item": {
                 "@type": "SoftwareApplication",
                 "name": "OpenBGA Lab Ops",
-                "description": "A laboratory client portal and service desk for one US laboratory. A client can request a pickup or order supplies. Staff route tickets to the right team and respond in the portal, where clients can follow each request.",
+                "description": "A client portal and service desk for an organization with one or more laboratories. Clients can request pickups and order supplies. Staff route each ticket to the right team and clients can follow its progress.",
                 "url": "https://openbga.github.io/lab-ops/",
                 "license": "https://spdx.org/licenses/AGPL-3.0-only.html",
                 "sameAs": "https://github.com/openbga/lab-ops",
@@ -195,7 +195,12 @@
     h2 { font-size: clamp(28px, 3.3vw, 40px); line-height: 1.16; }
     h3 { font-size: 21px; line-height: 1.25; letter-spacing: -0.02em; }
     .eyebrow { margin-bottom: 18px; font-size: 13px; font-weight: 650; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
-    .hero { padding-block: 72px 64px; }
+    .hero { padding-block: 64px; display: grid; grid-template-columns: 3fr 2fr; align-items: center; gap: 48px; }
+    .finder { display: block; padding: 24px; background: var(--wash); border-top: 3px solid var(--accent); }
+    .finder h2 { font-size: 21px; letter-spacing: -0.02em; }
+    .finder ul { list-style: none; padding: 0; margin-top: 12px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; }
+    .finder a { display: flex; align-items: center; height: 100%; padding-block: 10px; border-bottom: 1px solid var(--line); color: var(--accent); text-decoration: underline; }
+    .finder a:hover { color: var(--accent-hover); }
     .intro { margin-top: 26px; max-width: 58ch; font-size: 19px; color: var(--muted); }
     .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 30px; }
     .button { min-height: 48px; display: inline-flex; align-items: center; border-radius: 6px; padding: 12px 18px; text-decoration: none; font-size: 14px; font-weight: 650; }
@@ -206,11 +211,13 @@
     .projects { background: var(--wash); padding-block: 64px 72px; border-block: 1px solid var(--line); }
     .section-lead { margin-top: 14px; max-width: 62ch; color: var(--muted); }
     .grid { list-style: none; padding: 0; margin-top: 36px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 20px; }
-    .card { display: flex; flex-direction: column; gap: 12px; height: 100%; padding: 26px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; }
+    .card { scroll-margin-top: 24px; display: flex; flex-direction: column; gap: 12px; height: 100%; padding: 26px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; }
     .card p { color: var(--muted); font-size: 16px; }
-    .licence { font-size: 13px; font-weight: 600; color: var(--accent); }
-    .links { list-style: none; padding: 0; margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 14px; font-weight: 650; }
-    .note { margin-top: 28px; font-size: 14px; color: var(--muted); max-width: 70ch; }
+    .card:target { border-color: var(--accent); }
+    .links li:first-child { flex-basis: 100%; }
+    .links { list-style: none; padding: 0; margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; font-weight: 650; }
+    .evaluation { margin-top: 40px; max-width: 72ch; }
+    .evaluation p { margin-top: 12px; }
     .band { padding-block: 64px; }
     .band .copy { margin-top: 18px; max-width: 64ch; }
     .band .copy + .copy { margin-top: 14px; }
@@ -218,6 +225,14 @@
     .support p { font-weight: 600; }
     footer { padding-block: 32px; font-size: 14px; color: var(--muted); }
     footer ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+    @media (max-width: 980px) {
+      .hero { grid-template-columns: 1fr; gap: 32px; }
+      .finder ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .finder ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .finder { padding: 16px; }
+    }
     @media (max-width: 640px) {
       .site-header { flex-direction: column; align-items: flex-start; gap: 14px; }
       .hero { padding-block: 44px 44px; }
@@ -241,105 +256,126 @@
     </header>
     <main id="main">
       <section class="hero wrap" aria-labelledby="title">
-        <p class="eyebrow">Open source &middot; AGPL-3.0-only</p>
-        <h1 id="title">Open-source software for laboratories.</h1>
-        <p class="intro">OpenBGA is a set of eight projects from BGASoft: five LIMS, a biorepository system, an interface engine and a client service desk. Each has its own project site, source code and, for most, a hosted demo with synthetic data.</p>
-        <div class="actions">
-          <a class="button primary" href="#projects">See the eight projects</a>
-          <a class="button secondary" href="https://bgasoft.com/openbga/">About OpenBGA on bgasoft.com</a>
+        <div>
+          <p class="eyebrow">OpenBGA by BGASoft</p>
+          <h1 id="title">Free, open-source LIMS and lab software</h1>
+          <p class="intro">Choose a laboratory information management system (LIMS) for the tests you run. If you already have a LIMS, you can explore separate tools for biobank inventory, analyzer connections and client requests.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects">Compare all eight projects</a>
+            <a class="button secondary" href="#cost">Hosting and support</a>
+          </div>
         </div>
+        <nav class="finder" aria-labelledby="finder-title">
+          <h2 id="finder-title">Find software by lab task</h2>
+          <ul>
+            <li><a href="#environmental-lims">Water and soil testing</a></li>
+            <li><a href="#qm-lims">Manufacturing QC</a></li>
+            <li><a href="#toxicology-lims">Clinical toxicology</a></li>
+            <li><a href="#biorepository">Specimen storage</a></li>
+            <li><a href="#interface-engine">Analyzer interfaces</a></li>
+            <li><a href="#lab-ops">Client requests</a></li>
+            <li><a href="#veterinary-lims">Veterinary diagnostics</a></li>
+            <li><a href="#pathology-lims">Anatomic pathology</a></li>
+          </ul>
+        </nav>
       </section>
 
       <section class="projects" id="projects" aria-labelledby="projects-title">
         <div class="wrap">
-          <h2 id="projects-title">The eight projects</h2>
-          <p class="section-lead">Every project is released under AGPL-3.0-only. All eight are in development; OpenBGA Toxicology LIMS and OpenBGA Interface Engine are not clinically validated.</p>
+          <h2 id="projects-title">Which project fits your lab?</h2>
+          <p class="section-lead">All eight projects are in development. The six web applications have public demos with synthetic data. Use only invented records. OpenBGA Toxicology LIMS and OpenBGA Interface Engine run locally and have not been clinically validated.</p>
           <ul class="grid">
-          <li class="card">
+          <li class="card" id="environmental-lims">
             <h3>OpenBGA Environmental LIMS</h3>
-            <p>A free environmental LIMS for US water, wastewater and soil testing laboratories. Follow a sample from chain of custody and receipt through batch QC and holding-time checks to an independently reviewed result and a versioned client report.</p>
-            <p class="licence">AGPL-3.0-only</p>
+            <p>A LIMS for US labs testing water, wastewater and soil. Record chain of custody at receipt and check holding times. An independent reviewer checks results before authorized staff issue a client report.</p>
             <ul class="links">
               <li><a href="https://openbga.github.io/environmental-lims/" aria-label="Water testing workflow for OpenBGA Environmental LIMS">Water testing workflow</a></li>
-              <li><a href="https://github.com/openbga/environmental-lims" aria-label="OpenBGA Environmental LIMS on GitHub">GitHub repository</a></li>
-              <li><a href="https://smart-roots-lims.onrender.com" aria-label="OpenBGA Environmental LIMS hosted demo">Hosted demo</a></li>
+              <li><a href="https://openbga.github.io/environmental-lims/roadmap/" aria-label="Roadmap for OpenBGA Environmental LIMS">Roadmap</a></li>
+              <li><a href="https://github.com/openbga/environmental-lims" aria-label="Source code for OpenBGA Environmental LIMS">Source code</a></li>
+              <li><a href="https://smart-roots-lims.onrender.com" aria-label="Try demo of OpenBGA Environmental LIMS">Try demo</a></li>
             </ul>
           </li>
-          <li class="card">
+          <li class="card" id="qm-lims">
             <h3>OpenBGA QM LIMS</h3>
-            <p>A quality management (QM) LIMS for manufacturing quality control laboratories. Trace each material lot from sampling and testing through independent review to the QC decision and a versioned certificate of analysis (CoA).</p>
-            <p class="licence">AGPL-3.0-only</p>
+            <p>A quality management (QM) LIMS for manufacturing labs. Check results against the specifications for a material lot. After independent review, record the quality control decision and issue a versioned certificate of analysis (CoA).</p>
             <ul class="links">
               <li><a href="https://openbga.github.io/qm-lims/" aria-label="Lot testing and CoA example for OpenBGA QM LIMS">Lot testing and CoA example</a></li>
-              <li><a href="https://github.com/openbga/qm-lims" aria-label="OpenBGA QM LIMS on GitHub">GitHub repository</a></li>
-              <li><a href="https://fresh-coa-lims.onrender.com" aria-label="OpenBGA QM LIMS hosted demo">Hosted demo</a></li>
+              <li><a href="https://openbga.github.io/qm-lims/roadmap.html" aria-label="Roadmap for OpenBGA QM LIMS">Roadmap</a></li>
+              <li><a href="https://github.com/openbga/qm-lims" aria-label="Source code for OpenBGA QM LIMS">Source code</a></li>
+              <li><a href="https://fresh-coa-lims.onrender.com" aria-label="Try demo of OpenBGA QM LIMS">Try demo</a></li>
             </ul>
           </li>
-          <li class="card">
+          <li class="card" id="toxicology-lims">
             <h3>OpenBGA Toxicology LIMS</h3>
-            <p>An offline toxicology LIS for small US clinical laboratories. Record orders, check analyzer results and quality controls, and issue a versioned PDF after technical review. It runs on one laboratory computer without a server or internet connection.</p>
-            <p class="licence">AGPL-3.0-only</p>
+            <p>An offline laboratory information system (LIS) for small US toxicology labs. Check analyzer results and quality controls before technical review. Each report version has its own PDF. The software runs on one computer without a server.</p>
             <ul class="links">
               <li><a href="https://openbga.github.io/toxicology-lims/" aria-label="Offline toxicology workflow for OpenBGA Toxicology LIMS">Offline toxicology workflow</a></li>
-              <li><a href="https://github.com/openbga/toxicology-lims" aria-label="OpenBGA Toxicology LIMS on GitHub">GitHub repository</a></li>
+              <li><a href="https://openbga.github.io/toxicology-lims/#status" aria-label="Release status for OpenBGA Toxicology LIMS">Release status</a></li>
+              <li><a href="https://github.com/openbga/toxicology-lims" aria-label="Source code for OpenBGA Toxicology LIMS">Source code</a></li>
             </ul>
           </li>
-          <li class="card">
+          <li class="card" id="biorepository">
             <h3>OpenBGA Biorepository</h3>
             <p>Biobank inventory software for specimen storage and custody. Locate an aliquot by freezer, box and position. Review its checkout history and check proposed distributions against consent and agreement records.</p>
-            <p class="licence">AGPL-3.0-only</p>
             <ul class="links">
               <li><a href="https://openbga.github.io/biorepository/" aria-label="Specimen storage and custody for OpenBGA Biorepository">Specimen storage and custody</a></li>
-              <li><a href="https://github.com/openbga/biorepository" aria-label="OpenBGA Biorepository on GitHub">GitHub repository</a></li>
-              <li><a href="https://vapor-phase.onrender.com" aria-label="OpenBGA Biorepository hosted demo">Hosted demo</a></li>
+              <li><a href="https://openbga.github.io/biorepository/roadmap/" aria-label="Roadmap for OpenBGA Biorepository">Roadmap</a></li>
+              <li><a href="https://github.com/openbga/biorepository" aria-label="Source code for OpenBGA Biorepository">Source code</a></li>
+              <li><a href="https://vapor-phase.onrender.com" aria-label="Try demo of OpenBGA Biorepository">Try demo</a></li>
             </ul>
           </li>
-          <li class="card">
+          <li class="card" id="interface-engine">
             <h3>OpenBGA Interface Engine</h3>
-            <p>An interface engine for clinical laboratories. Connect ASTM analyzers to laboratory systems, exchange HL7 v2 messages over MLLP and track delimited files. Each message is recorded on a computer the laboratory owns.</p>
-            <p class="licence">AGPL-3.0-only</p>
+            <p>Connect ASTM analyzers to a laboratory information system (LIS). Follow a message to each destination and check the HL7 reply. A serial bridge can pass data through without recording it.</p>
             <ul class="links">
               <li><a href="https://openbga.github.io/interface-engine/" aria-label="HL7 and ASTM interfaces for OpenBGA Interface Engine">HL7 and ASTM interfaces</a></li>
-              <li><a href="https://github.com/openbga/interface-engine" aria-label="OpenBGA Interface Engine on GitHub">GitHub repository</a></li>
+              <li><a href="https://openbga.github.io/interface-engine/#status" aria-label="Release status for OpenBGA Interface Engine">Release status</a></li>
+              <li><a href="https://github.com/openbga/interface-engine" aria-label="Source code for OpenBGA Interface Engine">Source code</a></li>
             </ul>
           </li>
-          <li class="card">
+          <li class="card" id="lab-ops">
             <h3>OpenBGA Lab Ops</h3>
-            <p>A laboratory client portal and service desk for one US laboratory. A client can request a pickup or order supplies. Staff route tickets to the right team and respond in the portal, where clients can follow each request.</p>
-            <p class="licence">AGPL-3.0-only</p>
+            <p>A client portal and service desk for an organization with one or more laboratories. Clients can request pickups and order supplies. Staff route each ticket to the right team and clients can follow its progress.</p>
             <ul class="links">
               <li><a href="https://openbga.github.io/lab-ops/" aria-label="Client requests and pickups for OpenBGA Lab Ops">Client requests and pickups</a></li>
-              <li><a href="https://github.com/openbga/lab-ops" aria-label="OpenBGA Lab Ops on GitHub">GitHub repository</a></li>
-              <li><a href="https://openbga-lab-ops.onrender.com/" aria-label="OpenBGA Lab Ops hosted demo">Hosted demo</a></li>
+              <li><a href="https://openbga.github.io/lab-ops/roadmap/" aria-label="Roadmap for OpenBGA Lab Ops">Roadmap</a></li>
+              <li><a href="https://github.com/openbga/lab-ops" aria-label="Source code for OpenBGA Lab Ops">Source code</a></li>
+              <li><a href="https://openbga-lab-ops.onrender.com/" aria-label="Try demo of OpenBGA Lab Ops">Try demo</a></li>
             </ul>
           </li>
-          <li class="card">
+          <li class="card" id="veterinary-lims">
             <h3>OpenBGA Veterinary LIMS</h3>
             <p>A veterinary diagnostic LIMS for US laboratories. Track animal specimens, enter results against species-specific reference intervals and review them independently. Clients can read released preliminary and final reports in the portal.</p>
-            <p class="licence">AGPL-3.0-only</p>
             <ul class="links">
               <li><a href="https://openbga.github.io/veterinary-lims/" aria-label="Veterinary specimen tracking for OpenBGA Veterinary LIMS">Veterinary specimen tracking</a></li>
-              <li><a href="https://github.com/openbga/veterinary-lims" aria-label="OpenBGA Veterinary LIMS on GitHub">GitHub repository</a></li>
-              <li><a href="https://openbga-veterinary-lims.onrender.com/" aria-label="OpenBGA Veterinary LIMS hosted demo">Hosted demo</a></li>
+              <li><a href="https://openbga.github.io/veterinary-lims/roadmap/" aria-label="Roadmap for OpenBGA Veterinary LIMS">Roadmap</a></li>
+              <li><a href="https://github.com/openbga/veterinary-lims" aria-label="Source code for OpenBGA Veterinary LIMS">Source code</a></li>
+              <li><a href="https://openbga-veterinary-lims.onrender.com/" aria-label="Try demo of OpenBGA Veterinary LIMS">Try demo</a></li>
             </ul>
           </li>
-          <li class="card">
+          <li class="card" id="pathology-lims">
             <h3>OpenBGA Pathology LIMS</h3>
             <p>An anatomic pathology LIMS for tracking specimen parts, blocks and slides. Staff record grossing and slide checks. The pathologist signs out the diagnosis and issues a PDF report. Reports in the client portal are planned.</p>
-            <p class="licence">AGPL-3.0-only</p>
             <ul class="links">
               <li><a href="https://openbga.github.io/pathology-lims/" aria-label="Block and slide tracking for OpenBGA Pathology LIMS">Block and slide tracking</a></li>
-              <li><a href="https://github.com/openbga/pathology-lims" aria-label="OpenBGA Pathology LIMS on GitHub">GitHub repository</a></li>
-              <li><a href="https://openbga-pathology-lims.onrender.com/" aria-label="OpenBGA Pathology LIMS hosted demo">Hosted demo</a></li>
+              <li><a href="https://openbga.github.io/pathology-lims/roadmap/" aria-label="Roadmap for OpenBGA Pathology LIMS">Roadmap</a></li>
+              <li><a href="https://github.com/openbga/pathology-lims" aria-label="Source code for OpenBGA Pathology LIMS">Source code</a></li>
+              <li><a href="https://openbga-pathology-lims.onrender.com/" aria-label="Try demo of OpenBGA Pathology LIMS">Try demo</a></li>
             </ul>
           </li>
           </ul>
+          <div class="evaluation">
+            <h3>What should you try in a demo?</h3>
+            <p>Start with a case that needs a second look. If a lot fails a test, <a href="https://openbga.github.io/qm-lims/roadmap.html#investigations">follow the investigation in OpenBGA QM LIMS</a> and check who can authorize a retest.</p>
+            <p>If a client asks for a correction, see how <a href="https://openbga.github.io/environmental-lims/roadmap/#built-reports">OpenBGA Environmental LIMS keeps the original report</a>. For a biobank, check <a href="https://openbga.github.io/biorepository/roadmap/#built-distribution">what happens when a participant withdraws consent</a> before a specimen ships.</p>
+          </div>
         </div>
       </section>
 
       <section class="band wrap" id="cost" aria-labelledby="cost-title">
-        <h2 id="cost-title">What it costs</h2>
-        <p class="copy">There is no licence fee. The source code is released under AGPL-3.0-only, so you can read it, run it and change it under that licence. You can run the web applications yourself or pay BGASoft for setup, hosting and support. OpenBGA Toxicology LIMS and OpenBGA Interface Engine run at the laboratory.</p>
+        <h2 id="cost-title">What does it cost to run OpenBGA?</h2>
+        <p class="copy">All eight projects are free, open-source software under <a href="https://spdx.org/licenses/AGPL-3.0-only.html">AGPL-3.0-only</a>. There is no software licence fee.</p>
+        <p class="copy">If you host a web application yourself, your lab provides the server and looks after updates and backups. BGASoft also offers paid hosting and support. The desktop toxicology LIS and the interface engine run on a computer at the lab.</p>
         <p class="copy"><a href="https://bgasoft.com/services/open-source-support/">Open-source support from BGASoft</a> &middot; <a href="https://bgasoft.com/openbga/#hosting">Compare hosting plans and prices</a></p>
       </section>
 
