@@ -1,13 +1,13 @@
 # openbga.github.io
 
 The GitHub organization site for [OpenBGA](https://github.com/openbga), served at
-<https://openbga.github.io/>. It holds a landing page for the eight OpenBGA projects, a
+<https://openbga.github.io/>. It holds a landing page for the nine OpenBGA projects, a
 `robots.txt`, a `sitemap.xml` that covers the landing page and every project site, and a
 `404.html`. The projects are OpenBGA Environmental LIMS, OpenBGA QM LIMS, OpenBGA Toxicology
-LIMS, OpenBGA Biorepository, OpenBGA Interface Engine, OpenBGA Lab Ops, OpenBGA Veterinary LIMS and OpenBGA Pathology LIMS. Each
-one publishes its
-own site from its own repository at `https://openbga.github.io/<repo>/`; this repository does not
-contain or change them.
+LIMS, OpenBGA Biorepository, OpenBGA Interface Engine, OpenBGA Lab Ops, OpenBGA Veterinary LIMS,
+OpenBGA Pathology LIMS and OpenBGA Clinical Research LIMS. Each project publishes its own site
+from its own repository at `https://openbga.github.io/<repo>/`. This repository holds only the
+organization site.
 
 Are you looking for support? Contact [bgasoft.com](https://bgasoft.com/).
 

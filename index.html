@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="google-site-verification" content="kjJpjp9HcT0XCippp9WHo10wKHWqaFmvI5slo4zgyKI">
     <title>Free, open-source LIMS and laboratory software | OpenBGA</title>
-    <meta name="description" content="Compare free, open-source LIMS and lab software by workflow. See which features are available, explore the roadmaps and try six demos with sample data.">
+    <meta name="description" content="Compare free, open-source LIMS and lab software by workflow. See which features are available, explore the roadmaps and try seven demos with sample data.">
     <meta name="theme-color" content="#0a6f7a">
     <link rel="canonical" href="https://openbga.github.io/">
     <meta property="og:site_name" content="OpenBGA">
     <meta property="og:title" content="Free, open-source LIMS and laboratory software | OpenBGA">
-    <meta property="og:description" content="Compare free, open-source LIMS and lab software by workflow. See which features are available, explore the roadmaps and try six demos with sample data.">
+    <meta property="og:description" content="Compare free, open-source LIMS and lab software by workflow. See which features are available, explore the roadmaps and try seven demos with sample data.">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://openbga.github.io/">
@@ -47,7 +47,7 @@
           "@type": "ItemList",
           "@id": "https://openbga.github.io/#projects",
           "name": "OpenBGA projects",
-          "numberOfItems": 8,
+          "numberOfItems": 9,
           "itemListElement": [
             {
               "@type": "ListItem",
@@ -150,6 +150,19 @@
                 "url": "https://openbga.github.io/pathology-lims/",
                 "license": "https://spdx.org/licenses/AGPL-3.0-only.html",
                 "sameAs": "https://github.com/openbga/pathology-lims",
+                "applicationCategory": "BusinessApplication"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "item": {
+                "@type": "SoftwareApplication",
+                "name": "OpenBGA Clinical Research LIMS",
+                "description": "A LIMS for central laboratories and research sites. Compare expected specimens with each visit’s shipment, resolve discrepancies with the site and prepare a sponsor CSV from independently reviewed results.",
+                "url": "https://openbga.github.io/clinical-research-lims/",
+                "license": "https://spdx.org/licenses/AGPL-3.0-only.html",
+                "sameAs": "https://github.com/openbga/clinical-research-lims",
                 "applicationCategory": "BusinessApplication"
               }
             }
@@ -261,7 +274,7 @@
           <h1 id="title">Free, open-source LIMS and lab software</h1>
           <p class="intro">Choose a laboratory information management system (LIMS) for the tests you run. If you already have a LIMS, you can explore separate tools for biobank inventory, analyzer connections and client requests.</p>
           <div class="actions">
-            <a class="button primary" href="#projects">Compare all eight projects</a>
+            <a class="button primary" href="#projects">Compare all nine projects</a>
             <a class="button secondary" href="#cost">Hosting and support</a>
           </div>
         </div>
@@ -276,6 +289,7 @@
             <li><a href="#lab-ops">Client requests</a></li>
             <li><a href="#veterinary-lims">Veterinary diagnostics</a></li>
             <li><a href="#pathology-lims">Anatomic pathology</a></li>
+            <li><a href="#clinical-research-lims">Clinical trial specimens</a></li>
           </ul>
         </nav>
       </section>
@@ -283,7 +297,7 @@
       <section class="projects" id="projects" aria-labelledby="projects-title">
         <div class="wrap">
           <h2 id="projects-title">Which project fits your lab?</h2>
-          <p class="section-lead">All eight projects are in development. The six web applications have public demos with synthetic data. Use only invented records. OpenBGA Toxicology LIMS and OpenBGA Interface Engine run locally and have not been clinically validated.</p>
+          <p class="section-lead">All nine projects are in development. The seven web applications have public demos with synthetic data. Use only invented records. OpenBGA Toxicology LIMS and OpenBGA Interface Engine run locally and have not been clinically validated.</p>
           <ul class="grid">
           <li class="card" id="environmental-lims">
             <h3>OpenBGA Environmental LIMS</h3>
@@ -363,6 +377,16 @@
               <li><a href="https://openbga-pathology-lims.onrender.com/" aria-label="Try demo of OpenBGA Pathology LIMS">Try demo</a></li>
             </ul>
           </li>
+          <li class="card" id="clinical-research-lims">
+            <h3>OpenBGA Clinical Research LIMS</h3>
+            <p>A LIMS for central laboratories and research sites. Compare expected specimens with each visit’s shipment, resolve discrepancies with the site and prepare a sponsor CSV from independently reviewed results.</p>
+            <ul class="links">
+              <li><a href="https://openbga.github.io/clinical-research-lims/" aria-label="Study visit reconciliation for OpenBGA Clinical Research LIMS">Study visit reconciliation</a></li>
+              <li><a href="https://openbga.github.io/clinical-research-lims/roadmap/" aria-label="Roadmap for OpenBGA Clinical Research LIMS">Roadmap</a></li>
+              <li><a href="https://github.com/openbga/clinical-research-lims" aria-label="Source code for OpenBGA Clinical Research LIMS">Source code</a></li>
+              <li><a href="https://openbga-clinical-research-lims.onrender.com/" aria-label="Try demo of OpenBGA Clinical Research LIMS">Try demo</a></li>
+            </ul>
+          </li>
           </ul>
           <div class="evaluation">
             <h3>What should you try in a demo?</h3>
@@ -374,7 +398,7 @@
 
       <section class="band wrap" id="cost" aria-labelledby="cost-title">
         <h2 id="cost-title">What does it cost to run OpenBGA?</h2>
-        <p class="copy">All eight projects are free, open-source software under <a href="https://spdx.org/licenses/AGPL-3.0-only.html">AGPL-3.0-only</a>. There is no software licence fee.</p>
+        <p class="copy">All nine projects are free, open-source software under <a href="https://spdx.org/licenses/AGPL-3.0-only.html">AGPL-3.0-only</a>. There is no software licence fee.</p>
         <p class="copy">If you host a web application yourself, your lab provides the server and looks after updates and backups. BGASoft also offers paid hosting and support. The desktop toxicology LIS and the interface engine run on a computer at the lab.</p>
         <p class="copy"><a href="https://bgasoft.com/services/open-source-support/">Open-source support from BGASoft</a> &middot; <a href="https://bgasoft.com/openbga/#hosting">Compare hosting plans and prices</a></p>
       </section>
