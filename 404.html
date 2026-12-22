@@ -6,20 +6,23 @@
     <title>Page not found | OpenBGA</title>
     <meta name="description" content="This page does not exist. Go back to the OpenBGA landing page to find the nine OpenBGA projects.">
     <meta name="robots" content="noindex">
-    <meta name="theme-color" content="#0a6f7a">
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <meta name="theme-color" content="#e1efeb">
+    <link rel="icon" href="/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <style>
     :root {
       color-scheme: light;
-      --ink: #1a1f26;
-      --muted: #525c6b;
-      --accent: #0a6f7a;
-      --accent-hover: #085a63;
-      --pale: #e3f1f3;
-      --line: #dadee5;
+      --teal: #40beb1;
+      --blue: #458db5;
+      --ink: #0e3331;
+      --muted: #27504c;
+      --accent: #1a6c64;
+      --accent-hover: #0e3331;
+      --pale: #e1efeb;
+      --line: #bdd0cb;
       --paper: #ffffff;
-      --wash: #f6f7f9;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --wash: #eef5f3;
+      font-family: "Avenir Next", Avenir, "Nunito Sans", "Segoe UI", system-ui, sans-serif;
       color: var(--ink);
       background: var(--paper);
       font-synthesis: none;
@@ -30,17 +33,17 @@
     a:hover { color: var(--accent-hover); }
     :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
     h1, h2, h3, p, ul { margin: 0; }
-    .wrap { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
     .skip-link { position: absolute; top: -100px; left: 20px; z-index: 2; padding: 12px 20px; background: var(--paper); }
     .skip-link:focus { top: 12px; }
-    .site-header { display: flex; justify-content: space-between; gap: 28px; align-items: center; padding-block: 24px; border-bottom: 1px solid var(--line); }
-    .wordmark { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
-    .wordmark span span { color: var(--accent); }
-    .brand-mark { width: 34px; height: 34px; flex-shrink: 0; }
+    .site-header { display: flex; justify-content: space-between; gap: 28px; align-items: center; padding-block: 22px; }
+    .top { background: var(--pale); }
+    .logo, .logo img { display: block; }
+    .logo img { width: auto; height: 72px; }
     nav { display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 14px; font-weight: 600; }
     nav a { color: var(--ink); text-decoration: none; }
     nav a:hover { text-decoration: underline; }
-    h1, h2 { text-wrap: balance; font-weight: 650; letter-spacing: -0.035em; }
+    h1, h2 { text-wrap: balance; font-weight: 600; letter-spacing: -0.015em; }
     h1 { font-size: clamp(36px, 5vw, 62px); line-height: 1.08; max-width: 18ch; }
     h2 { font-size: clamp(28px, 3.3vw, 40px); line-height: 1.16; }
     h3 { font-size: 21px; line-height: 1.25; letter-spacing: -0.02em; }
@@ -51,10 +54,10 @@
     .button { min-height: 48px; display: inline-flex; align-items: center; border-radius: 6px; padding: 12px 18px; text-decoration: none; font-size: 14px; font-weight: 650; }
     .primary { background: var(--accent); color: var(--paper); }
     .primary:hover { background: var(--accent-hover); color: var(--paper); }
-    .secondary { border: 1px solid var(--line); color: var(--ink); }
-    .secondary:hover { border-color: var(--accent); color: var(--accent-hover); }
+    .secondary { border: 1px solid var(--accent); color: var(--accent); }
+    .secondary:hover { background: var(--paper); color: var(--accent-hover); }
     .projects { background: var(--wash); padding-block: 64px 72px; border-block: 1px solid var(--line); }
-    .section-lead { margin-top: 14px; max-width: 62ch; color: var(--muted); }
+    .section-lead { margin-top: 14px; color: var(--muted); }
     .grid { list-style: none; padding: 0; margin-top: 36px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 20px; }
     .card { display: flex; flex-direction: column; gap: 12px; height: 100%; padding: 26px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; }
     .card p { color: var(--muted); font-size: 16px; }
@@ -62,7 +65,7 @@
     .links { list-style: none; padding: 0; margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 14px; font-weight: 650; }
     .note { margin-top: 28px; font-size: 14px; color: var(--muted); max-width: 70ch; }
     .band { padding-block: 64px; }
-    .band .copy { margin-top: 18px; max-width: 64ch; }
+    .band .copy { margin-top: 18px; }
     .band .copy + .copy { margin-top: 14px; }
     .support { background: var(--pale); padding-block: 28px; }
     .support p { font-weight: 600; }
@@ -76,12 +79,11 @@
     </style>
   </head>
   <body>
+    <div class="top">
     <header class="site-header wrap">
-      <a class="wordmark" href="/" aria-label="OpenBGA home">
-        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#0a6f7a"/><g fill="#fff"><circle cx="13" cy="12" r="3.4"/><circle cx="27" cy="12" r="3.4"/><circle cx="13" cy="20" r="3.4"/><circle cx="27" cy="20" r="3.4"/><circle cx="13" cy="28" r="3.4"/><circle cx="27" cy="28" r="3.4"/></g></svg>
-        <span>Open<span>BGA</span></span>
-      </a>
+      <a class="logo" href="/"><img src="/img/openbga-logo.png" width="501" height="370" alt="OpenBGA home"></a>
     </header>
+    </div>
     <main>
       <section class="hero wrap" aria-labelledby="title">
         <p class="eyebrow">Error 404</p>

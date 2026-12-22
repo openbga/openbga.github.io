@@ -6,7 +6,7 @@
     <meta name="google-site-verification" content="kjJpjp9HcT0XCippp9WHo10wKHWqaFmvI5slo4zgyKI">
     <title>Free, open-source LIMS and laboratory software | OpenBGA</title>
     <meta name="description" content="Compare free, open-source LIMS and lab software by workflow. See which features are available, explore the roadmaps and try seven demos with sample data.">
-    <meta name="theme-color" content="#0a6f7a">
+    <meta name="theme-color" content="#e1efeb">
     <link rel="canonical" href="https://openbga.github.io/">
     <meta property="og:site_name" content="OpenBGA">
     <meta property="og:title" content="Free, open-source LIMS and laboratory software | OpenBGA">
@@ -15,7 +15,8 @@
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://openbga.github.io/">
     <meta name="twitter:card" content="summary">
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <!-- Privacy-friendly analytics by Plausible -->
     <script async src="https://plausible.io/js/pa-As5SrVpCQgama4d7wsW_9.js"></script>
     <script>
@@ -30,11 +31,12 @@
           "@type": "Organization",
           "@id": "https://openbga.github.io/#organization",
           "name": "OpenBGA",
-          "url": "https://openbga.github.io/",
-          "logo": "https://openbga.github.io/favicon.svg",
+          "url": "https://openbga.org/",
+          "logo": "https://openbga.org/img/openbga-logo.png",
           "description": "Open-source software for laboratories, published by BGASoft Inc. under AGPL-3.0-only.",
           "sameAs": [
             "https://github.com/openbga",
+            "https://openbga.github.io/",
             "https://bgasoft.com/openbga/"
           ],
           "parentOrganization": {
@@ -174,15 +176,17 @@
     <style>
     :root {
       color-scheme: light;
-      --ink: #1a1f26;
-      --muted: #525c6b;
-      --accent: #0a6f7a;
-      --accent-hover: #085a63;
-      --pale: #e3f1f3;
-      --line: #dadee5;
+      --teal: #40beb1;
+      --blue: #458db5;
+      --ink: #0e3331;
+      --muted: #27504c;
+      --accent: #1a6c64;
+      --accent-hover: #0e3331;
+      --pale: #e1efeb;
+      --line: #bdd0cb;
       --paper: #ffffff;
-      --wash: #f6f7f9;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --wash: #eef5f3;
+      font-family: "Avenir Next", Avenir, "Nunito Sans", "Segoe UI", system-ui, sans-serif;
       color: var(--ink);
       background: var(--paper);
       font-synthesis: none;
@@ -193,23 +197,24 @@
     a:hover { color: var(--accent-hover); }
     :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
     h1, h2, h3, p, ul { margin: 0; }
-    .wrap { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
     .skip-link { position: absolute; top: -100px; left: 20px; z-index: 2; padding: 12px 20px; background: var(--paper); }
     .skip-link:focus { top: 12px; }
-    .site-header { display: flex; justify-content: space-between; gap: 28px; align-items: center; padding-block: 24px; border-bottom: 1px solid var(--line); }
-    .wordmark { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
-    .wordmark span span { color: var(--accent); }
-    .brand-mark { width: 34px; height: 34px; flex-shrink: 0; }
+    .site-header { display: flex; justify-content: space-between; gap: 28px; align-items: center; padding-block: 22px; }
+    .top { background: var(--pale); }
+    .logo, .logo img { display: block; }
+    .logo img { width: auto; height: 72px; }
     nav { display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 14px; font-weight: 600; }
     nav a { color: var(--ink); text-decoration: none; }
     nav a:hover { text-decoration: underline; }
-    h1, h2 { text-wrap: balance; font-weight: 650; letter-spacing: -0.035em; }
+    h1, h2 { text-wrap: balance; font-weight: 600; letter-spacing: -0.015em; }
     h1 { font-size: clamp(36px, 5vw, 62px); line-height: 1.08; max-width: 18ch; }
+    .keep { white-space: nowrap; }
     h2 { font-size: clamp(28px, 3.3vw, 40px); line-height: 1.16; }
     h3 { font-size: 21px; line-height: 1.25; letter-spacing: -0.02em; }
     .eyebrow { margin-bottom: 18px; font-size: 13px; font-weight: 650; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
     .hero { padding-block: 64px; display: grid; grid-template-columns: 3fr 2fr; align-items: center; gap: 48px; }
-    .finder { display: block; padding: 24px; background: var(--wash); border-top: 3px solid var(--accent); }
+    .finder { display: block; padding: 24px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; }
     .finder h2 { font-size: 21px; letter-spacing: -0.02em; }
     .finder ul { list-style: none; padding: 0; margin-top: 12px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 18px; }
     .finder a { display: flex; align-items: center; height: 100%; padding-block: 10px; border-bottom: 1px solid var(--line); color: var(--accent); text-decoration: underline; }
@@ -219,24 +224,26 @@
     .button { min-height: 48px; display: inline-flex; align-items: center; border-radius: 6px; padding: 12px 18px; text-decoration: none; font-size: 14px; font-weight: 650; }
     .primary { background: var(--accent); color: var(--paper); }
     .primary:hover { background: var(--accent-hover); color: var(--paper); }
-    .secondary { border: 1px solid var(--line); color: var(--ink); }
-    .secondary:hover { border-color: var(--accent); color: var(--accent-hover); }
+    .secondary { border: 1px solid var(--accent); color: var(--accent); }
+    .secondary:hover { background: var(--paper); color: var(--accent-hover); }
     .projects { background: var(--wash); padding-block: 64px 72px; border-block: 1px solid var(--line); }
-    .section-lead { margin-top: 14px; max-width: 62ch; color: var(--muted); }
+    .section-lead { margin-top: 14px; color: var(--muted); }
     .grid { list-style: none; padding: 0; margin-top: 36px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 20px; }
-    .card { scroll-margin-top: 24px; display: flex; flex-direction: column; gap: 12px; height: 100%; padding: 26px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; }
+    .card { scroll-margin-top: 24px; display: flex; flex-direction: column; gap: 12px; height: 100%; padding: 26px; background: var(--paper); border: 1px solid var(--line); border-left: 8px solid var(--teal); border-radius: 12px; }
+    .card.tool { border-left-color: var(--blue); }
     .card p { color: var(--muted); font-size: 16px; }
     .card:target { border-color: var(--accent); }
     .links li:first-child { flex-basis: 100%; }
     .links { list-style: none; padding: 0; margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; font-weight: 650; }
-    .evaluation { margin-top: 40px; max-width: 72ch; }
+    .evaluation { margin-top: 40px; }
     .evaluation p { margin-top: 12px; }
     .band { padding-block: 64px; }
-    .band .copy { margin-top: 18px; max-width: 64ch; }
+    .band .copy { margin-top: 18px; }
     .band .copy + .copy { margin-top: 14px; }
     .support { background: var(--pale); padding-block: 28px; }
     .support p { font-weight: 600; }
     footer { padding-block: 32px; font-size: 14px; color: var(--muted); }
+    footer p { margin-top: 12px; }
     footer ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; }
     @media (max-width: 980px) {
       .hero { grid-template-columns: 1fr; gap: 32px; }
@@ -255,27 +262,28 @@
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+    <div class="top">
     <header class="site-header wrap">
-      <a class="wordmark" href="/" aria-label="OpenBGA home">
-        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#0a6f7a"/><g fill="#fff"><circle cx="13" cy="12" r="3.4"/><circle cx="27" cy="12" r="3.4"/><circle cx="13" cy="20" r="3.4"/><circle cx="27" cy="20" r="3.4"/><circle cx="13" cy="28" r="3.4"/><circle cx="27" cy="28" r="3.4"/></g></svg>
-        <span>Open<span>BGA</span></span>
-      </a>
+      <a class="logo" href="/"><img src="/img/openbga-logo.png" width="501" height="370" alt="OpenBGA home"></a>
       <nav aria-label="Main navigation">
         <a href="#projects">Projects</a>
         <a href="#cost">Cost and licence</a>
         <a href="https://github.com/openbga">GitHub</a>
-        <a href="https://bgasoft.com/openbga/">About OpenBGA</a>
+        <a href="https://openbga.org/sponsor/">Sponsor</a>
+        <a href="https://openbga.org/">About OpenBGA</a>
       </nav>
     </header>
+    </div>
     <main id="main">
+      <div class="top">
       <section class="hero wrap" aria-labelledby="title">
         <div>
-          <p class="eyebrow">OpenBGA by BGASoft</p>
-          <h1 id="title">Free, open-source LIMS and lab software</h1>
+          <p class="eyebrow">OpenBGA project finder</p>
+          <h1 id="title">Free, <span class="keep">open-source</span> LIMS and lab software</h1>
           <p class="intro">Choose a laboratory information management system (LIMS) for the tests you run. If you already have a LIMS, you can explore separate tools for biobank inventory, analyzer connections and client requests.</p>
           <div class="actions">
             <a class="button primary" href="#projects">Compare all nine projects</a>
-            <a class="button secondary" href="#cost">Hosting and support</a>
+            <a class="button secondary" href="#cost">Hosting, support and services</a>
           </div>
         </div>
         <nav class="finder" aria-labelledby="finder-title">
@@ -293,6 +301,7 @@
           </ul>
         </nav>
       </section>
+      </div>
 
       <section class="projects" id="projects" aria-labelledby="projects-title">
         <div class="wrap">
@@ -328,7 +337,7 @@
               <li><a href="https://github.com/openbga/toxicology-lims" aria-label="Source code for OpenBGA Toxicology LIMS">Source code</a></li>
             </ul>
           </li>
-          <li class="card" id="biorepository">
+          <li class="card tool" id="biorepository">
             <h3>OpenBGA Biorepository</h3>
             <p>Biobank inventory software for specimen storage and custody. Locate an aliquot by freezer, box and position. Review its checkout history and check proposed distributions against consent and agreement records.</p>
             <ul class="links">
@@ -338,7 +347,7 @@
               <li><a href="https://vapor-phase.onrender.com" aria-label="Try demo of OpenBGA Biorepository">Try demo</a></li>
             </ul>
           </li>
-          <li class="card" id="interface-engine">
+          <li class="card tool" id="interface-engine">
             <h3>OpenBGA Interface Engine</h3>
             <p>Connect ASTM analyzers to a laboratory information system (LIS). Follow a message to each destination and check the HL7 reply. A serial bridge can pass data through without recording it.</p>
             <ul class="links">
@@ -347,7 +356,7 @@
               <li><a href="https://github.com/openbga/interface-engine" aria-label="Source code for OpenBGA Interface Engine">Source code</a></li>
             </ul>
           </li>
-          <li class="card" id="lab-ops">
+          <li class="card tool" id="lab-ops">
             <h3>OpenBGA Lab Ops</h3>
             <p>A client portal and service desk for an organization with one or more laboratories. Clients can request pickups and order supplies. Staff route each ticket to the right team and clients can follow its progress.</p>
             <ul class="links">
@@ -399,8 +408,8 @@
       <section class="band wrap" id="cost" aria-labelledby="cost-title">
         <h2 id="cost-title">What does it cost to run OpenBGA?</h2>
         <p class="copy">All nine projects are free, open-source software under <a href="https://spdx.org/licenses/AGPL-3.0-only.html">AGPL-3.0-only</a>. There is no software licence fee.</p>
-        <p class="copy">If you host a web application yourself, your lab provides the server and looks after updates and backups. BGASoft also offers paid hosting and support. The desktop toxicology LIS and the interface engine run on a computer at the lab.</p>
-        <p class="copy"><a href="https://bgasoft.com/services/open-source-support/">Open-source support from BGASoft</a> &middot; <a href="https://bgasoft.com/openbga/#hosting">Compare hosting plans and prices</a></p>
+        <p class="copy">If you host a web application yourself, your lab provides the server and looks after updates and backups. BGASoft also offers paid hosting, support and services. The desktop toxicology LIS and the interface engine run on a computer at the lab.</p>
+        <p class="copy"><a href="https://bgasoft.com/services/open-source-support/">Support and services from BGASoft</a> &middot; <a href="https://bgasoft.com/openbga/#hosting">Compare hosting plans and prices</a></p>
       </section>
 
       <section class="support" aria-label="Support">
@@ -411,11 +420,12 @@
     </main>
     <footer class="wrap">
       <ul>
-        <li>&copy; BGASoft Inc.</li>
-        <li><a href="https://github.com/openbga">github.com/openbga</a></li>
-        <li><a href="https://bgasoft.com/openbga/">bgasoft.com/openbga</a></li>
-        <li><a href="https://bgasoft.com/services/open-source-support/">Support</a></li>
+        <li><a href="https://openbga.org/">openbga.org</a></li>
+        <li><a href="https://openbga.org/sponsor/">Sponsor</a></li>
+        <li><a href="https://github.com/openbga">GitHub</a></li>
+        <li><a href="https://bgasoft.com/openbga/">Hosting, support and services from BGASoft</a></li>
       </ul>
+      <p>OpenBGA was started by BGASoft Inc. &copy; BGASoft Inc.</p>
     </footer>
   </body>
 </html>

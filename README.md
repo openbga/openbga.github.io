@@ -1,7 +1,7 @@
 # openbga.github.io
 
-The GitHub organization site for [OpenBGA](https://github.com/openbga), served at
-<https://openbga.github.io/>. It holds a landing page for the nine OpenBGA projects, a
+The project finder for [OpenBGA](https://openbga.org/), served at <https://openbga.github.io/>. The
+organization's own website is <https://openbga.org/>, from the `openbga.org` repository. It holds a landing page for the nine OpenBGA projects, a
 `robots.txt`, a `sitemap.xml` that covers the landing page and every project site, and a
 `404.html`. The projects are OpenBGA Environmental LIMS, OpenBGA QM LIMS, OpenBGA Toxicology
 LIMS, OpenBGA Biorepository, OpenBGA Interface Engine, OpenBGA Lab Ops, OpenBGA Veterinary LIMS,
@@ -18,7 +18,7 @@ pull request into `main` publishes it. Project sites are unaffected because GitH
 from the repositories named after them, under this host.
 
 Files are plain static assets: `index.html` (styles inline, no external fonts or frameworks),
-`404.html`, `favicon.svg`, `robots.txt`, `sitemap.xml` and `scripts/generate_sitemap.py`.
+`404.html`, `favicon.png`, `apple-touch-icon.png`, `img/`, `robots.txt`, `sitemap.xml` and `scripts/generate_sitemap.py`.
 
 ## Regenerating the sitemap
 
